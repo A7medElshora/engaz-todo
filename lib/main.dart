@@ -11,6 +11,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  GoogleFonts.config.allowRuntimeFetching = true;
+  FlutterError.onError = (details) {
+    FlutterError.presentError(details);
+  };
   runApp(const EngazApp());
 }
 
